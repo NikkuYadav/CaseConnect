@@ -1,33 +1,70 @@
+# --------------------------
+# Environment & Secrets
+# --------------------------
+.env
+*.env
+
+# --------------------------
 # Node.js dependencies
+# --------------------------
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# --------------------------
 # OS generated files
+# --------------------------
 .DS_Store
 Thumbs.db
 
+# --------------------------
 # Logs
+# --------------------------
 logs/
 *.log
 
+# --------------------------
 # Build output
+# --------------------------
 dist/
 build/
 
-# IDE files
+# --------------------------
+# IDE / Editor files
+# --------------------------
 .vscode/
 .idea/
 *.sublime-workspace
 *.sublime-project
 
+# --------------------------
+# .NET build files
+# --------------------------
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# --------------------------
 # Optional: coverage reports
+# --------------------------
 coverage/
 *.lcov
 
+# --------------------------
 # Optional: temp files
+# --------------------------
 tmp/
 temp/
 *.tmp
+
+# --------------------------
+# Deployment / host folders
+# --------------------------
 .vercel
+.env.production
+.env.development
+.env.local
+.env.test
